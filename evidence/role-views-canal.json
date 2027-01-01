@@ -1,0 +1,943 @@
+{
+  "sameFinalPerformance": true,
+  "recorded": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 1,
+        "world": "D",
+        "channel": "iris",
+        "trace": [],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 0,
+          "broken": false,
+          "reason": null,
+          "eligible": 0,
+          "log": []
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": []
+      }
+    },
+    {
+      "version": 2,
+      "actor": "iris",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "beats": 3,
+        "submitted": true,
+        "ownPending": 0,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 2,
+        "world": "D",
+        "channel": "iris",
+        "trace": [],
+        "pending": {
+          "iris": 0
+        },
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 0,
+          "broken": false,
+          "reason": null,
+          "eligible": 0,
+          "log": []
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": []
+      }
+    },
+    {
+      "version": 3,
+      "actor": "echo",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 3,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 1,
+          "broken": false,
+          "reason": null,
+          "eligible": 1,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          }
+        ]
+      }
+    },
+    {
+      "version": 4,
+      "actor": "echo",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "beats": 3,
+        "submitted": true,
+        "ownPending": 0,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 4,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {
+          "echo": 0
+        },
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 1,
+          "broken": false,
+          "reason": null,
+          "eligible": 1,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          }
+        ]
+      }
+    },
+    {
+      "version": 5,
+      "actor": "iris",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "011",
+          "own": "01",
+          "message": "_",
+          "key": "iris/011/01/_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "1",
+          "key": "echo/011/00/1"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 5,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 1,
+          "broken": false,
+          "reason": null,
+          "eligible": 1,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          }
+        ]
+      }
+    },
+    {
+      "version": 6,
+      "actor": "iris",
+      "iris": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "beats": 3,
+        "submitted": true,
+        "ownPending": 0,
+        "signal": {
+          "prefix": "011",
+          "own": "01",
+          "message": "_",
+          "key": "iris/011/01/_"
+        }
+      },
+      "echo": {
+        "phase": "Dreaming",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "1",
+          "key": "echo/011/00/1"
+        }
+      },
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 6,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {
+          "iris": 0
+        },
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 1,
+          "broken": false,
+          "reason": null,
+          "eligible": 1,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          }
+        ]
+      }
+    },
+    {
+      "version": 7,
+      "actor": "echo",
+      "iris": {
+        "phase": "Awake",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "011",
+          "own": "010",
+          "message": "_",
+          "key": "iris/011/010/_"
+        }
+      },
+      "echo": {
+        "phase": "Awake",
+        "channel": "iris",
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "beats": 3,
+        "submitted": false,
+        "ownPending": null,
+        "signal": {
+          "prefix": "011",
+          "own": "001",
+          "message": "1",
+          "key": "echo/011/001/1"
+        }
+      },
+      "keeper": {
+        "phase": "Awake",
+        "version": 7,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 7,
+          "broken": false,
+          "reason": null,
+          "eligible": 7,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 3,
+              "position": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          },
+          {
+            "iris": "iris/011/01/_",
+            "echo": "echo/011/00/1"
+          }
+        ]
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "iris": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 7,
+          "broken": false,
+          "reason": null,
+          "eligible": 7,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 3,
+              "position": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          },
+          {
+            "iris": "iris/011/01/_",
+            "echo": "echo/011/00/1"
+          }
+        ],
+        "verification": {
+          "followedPolicy": null,
+          "intact": true
+        }
+      },
+      "echo": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 7,
+          "broken": false,
+          "reason": null,
+          "eligible": 7,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 3,
+              "position": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          },
+          {
+            "iris": "iris/011/01/_",
+            "echo": "echo/011/00/1"
+          }
+        ],
+        "verification": {
+          "followedPolicy": null,
+          "intact": true
+        }
+      },
+      "keeper": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 7,
+          "broken": false,
+          "reason": null,
+          "eligible": 7,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 3,
+              "position": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          },
+          {
+            "iris": "iris/011/01/_",
+            "echo": "echo/011/00/1"
+          }
+        ],
+        "verification": {
+          "followedPolicy": null,
+          "intact": true
+        }
+      }
+    }
+  ],
+  "reversedActors": [
+    "keeper",
+    "echo",
+    "iris",
+    "iris",
+    "echo",
+    "echo",
+    "iris",
+    "keeper"
+  ]
+}

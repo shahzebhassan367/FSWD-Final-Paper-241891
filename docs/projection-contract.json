@@ -1,0 +1,130 @@
+{
+  "guide": {
+    "Asleep": [
+      "phase",
+      "title"
+    ],
+    "Dreaming": [
+      "phase",
+      "channel",
+      "mode",
+      "atlas",
+      "title",
+      "beat",
+      "beats",
+      "submitted",
+      "ownPending",
+      "signal",
+      "table",
+      "instruction"
+    ],
+    "Awake": [
+      "phase",
+      "channel",
+      "mode",
+      "atlas",
+      "title",
+      "beat",
+      "beats",
+      "submitted",
+      "ownPending",
+      "signal",
+      "table",
+      "instruction"
+    ]
+  },
+  "keeper": {
+    "Asleep": [
+      "phase",
+      "version",
+      "title"
+    ],
+    "Dreaming": [
+      "phase",
+      "version",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "mode",
+      "atlas",
+      "parent",
+      "draw",
+      "title",
+      "place",
+      "beats",
+      "weights",
+      "result",
+      "streams",
+      "histories"
+    ],
+    "Awake": [
+      "phase",
+      "version",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "mode",
+      "atlas",
+      "parent",
+      "draw",
+      "title",
+      "place",
+      "beats",
+      "weights",
+      "result",
+      "streams",
+      "histories"
+    ]
+  },
+  "audience": {
+    "Published": [
+      "phase",
+      "version",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "mode",
+      "atlas",
+      "parent",
+      "draw",
+      "title",
+      "place",
+      "beats",
+      "weights",
+      "result",
+      "streams",
+      "histories",
+      "verification"
+    ]
+  },
+  "receipt": {
+    "guide": [
+      "accepted",
+      "dive",
+      "key",
+      "action",
+      "seat",
+      "beat",
+      "bit",
+      "state"
+    ],
+    "keeper": [
+      "accepted",
+      "dive",
+      "key",
+      "action",
+      "version",
+      "phase"
+    ]
+  },
+  "normalisedInPairedComparison": {
+    "dive": "independent dive identifier",
+    "key": "independent request identifier",
+    "x-request-id": "independent request identifier",
+    "date": "wall clock"
+  },
+  "notes": "A guide never receives the journal version or the partner's status. ?beat=n replays an original private view with guide fields even after publication; the plain view is then the audience transcript."
+}

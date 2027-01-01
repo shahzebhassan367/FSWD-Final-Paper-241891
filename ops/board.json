@@ -128,6 +128,132 @@
           "refId": "A"
         }
       ]
+    },
+    {
+      "type": "timeseries",
+      "id": 10,
+      "title": "Error share",
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "sum(rate(lucid_http_seconds_count{status=~\"5..\"}[2m])) / sum(rate(lucid_http_seconds_count[2m]))",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 11,
+      "title": "Lock wait p95",
+      "gridPos": {
+        "x": 12,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(lucid_lock_wait_seconds_bucket[2m])))",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 12,
+      "title": "Stream backlog",
+      "gridPos": {
+        "x": 0,
+        "y": 24,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "max(lucid_stream_backlog)",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 13,
+      "title": "Oldest pending, seconds",
+      "gridPos": {
+        "x": 12,
+        "y": 24,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "max(lucid_oldest_pending_seconds)",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 14,
+      "title": "Stalled pairs",
+      "gridPos": {
+        "x": 0,
+        "y": 32,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "max(lucid_stalled_pairs)",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 15,
+      "title": "Interpretation lag",
+      "gridPos": {
+        "x": 12,
+        "y": 32,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "logic"
+      },
+      "targets": [
+        {
+          "expr": "max(lucid_interpretation_lag)",
+          "refId": "A"
+        }
+      ]
     }
   ],
   "refresh": "5s",

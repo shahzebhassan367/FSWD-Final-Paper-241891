@@ -1,0 +1,11 @@
+groups:
+  - name: lucid
+    rules:
+      - alert: ServiceStalled
+        expr: up{job="lucid"} == 0
+        for: 15s
+        annotations: {summary: "An API replica is not answering"}
+      - alert: PublicationDelayed
+        expr: max(lucid_oldest_pending_seconds) > 30
+        for: 15s
+        annotations: {summary: "Projections are more than 30 seconds behind"}

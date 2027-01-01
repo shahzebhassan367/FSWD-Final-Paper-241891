@@ -1,0 +1,567 @@
+{
+  "permitted": [
+    "Publication succeeds only after both last choices",
+    "Exactly one Iris bit is accepted",
+    "Readers see both choices only after publication"
+  ],
+  "result": {
+    "verdict": "LINEARIZABLE",
+    "order": [
+      "op1",
+      "op3",
+      "op2",
+      "op4",
+      "op5",
+      "op6",
+      "op7",
+      "op8"
+    ],
+    "omitted": [],
+    "explored": 11
+  },
+  "journal": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "beat": null,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "open",
+        "action": "open",
+        "version": 1,
+        "phase": "Dreaming"
+      }
+    },
+    {
+      "version": 2,
+      "actor": "iris",
+      "beat": 1,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r1",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 1,
+        "bit": 0,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 3,
+      "actor": "echo",
+      "beat": 1,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r2",
+        "action": "choose",
+        "seat": "echo",
+        "beat": 1,
+        "bit": 0,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 4,
+      "actor": "iris",
+      "beat": 2,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r3",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 2,
+        "bit": 0,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 5,
+      "actor": "echo",
+      "beat": 2,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r4",
+        "action": "choose",
+        "seat": "echo",
+        "beat": 2,
+        "bit": 0,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 6,
+      "actor": "iris",
+      "beat": 3,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 7,
+      "actor": "echo",
+      "beat": 3,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r6",
+        "action": "choose",
+        "seat": "echo",
+        "beat": 3,
+        "bit": 1,
+        "state": "sealed"
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "beat": null,
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r10",
+        "action": "publish",
+        "version": 8,
+        "phase": "Published"
+      }
+    }
+  ],
+  "lostReply": {
+    "checker": {
+      "verdict": "LINEARIZABLE",
+      "order": [
+        "op1",
+        "op3",
+        "op2",
+        "op4",
+        "op5",
+        "op6",
+        "op7",
+        "op8"
+      ],
+      "omitted": [],
+      "explored": 11
+    },
+    "durableReceipt": {
+      "state": "received",
+      "receipt": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0,
+        "state": "sealed"
+      }
+    }
+  },
+  "altered": {
+    "changed": "op4",
+    "result": {
+      "verdict": "NOT LINEARIZABLE",
+      "failingPrefix": [
+        "op1",
+        "op2",
+        "op3",
+        "op4"
+      ],
+      "contradictions": [
+        {
+          "order": [
+            "op1",
+            "op2",
+            "op3"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 200,
+            "body": {
+              "phase": "Published",
+              "version": 8
+            }
+          },
+          "recorded": {
+            "status": 409,
+            "body": null
+          }
+        },
+        {
+          "order": [
+            "op1",
+            "op2",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op1",
+            "op3",
+            "op2",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op1",
+            "op3",
+            "op4"
+          ],
+          "state": {
+            "phase": "Dreaming",
+            "version": 6,
+            "beat": 3,
+            "sealed": [
+              "iris"
+            ],
+            "trace": [
+              "00",
+              "00"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op1",
+            "op4"
+          ],
+          "state": {
+            "phase": "Dreaming",
+            "version": 6,
+            "beat": 3,
+            "sealed": [
+              "iris"
+            ],
+            "trace": [
+              "00",
+              "00"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op1",
+            "op3"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 200,
+            "body": {
+              "phase": "Published",
+              "version": 8
+            }
+          },
+          "recorded": {
+            "status": 409,
+            "body": null
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op1",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op3",
+            "op1",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op3",
+            "op4",
+            "op1"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "11"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "accepted": true,
+              "dive": "race-1798798964946",
+              "key": "r5",
+              "action": "choose",
+              "seat": "iris",
+              "beat": 3,
+              "bit": 0,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op4",
+            "op1"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "11"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "accepted": true,
+              "dive": "race-1798798964946",
+              "key": "r5",
+              "action": "choose",
+              "seat": "iris",
+              "beat": 3,
+              "bit": 0,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op4",
+            "op3"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "11"
+            ]
+          },
+          "expected": {
+            "status": 200,
+            "body": {
+              "phase": "Published",
+              "version": 8
+            }
+          },
+          "recorded": {
+            "status": 409,
+            "body": null
+          }
+        },
+        {
+          "order": [
+            "op3",
+            "op4",
+            "op1"
+          ],
+          "state": {
+            "phase": "Dreaming",
+            "version": 6,
+            "beat": 3,
+            "sealed": [
+              "iris"
+            ],
+            "trace": [
+              "00",
+              "00"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "accepted": true,
+              "dive": "race-1798798964946",
+              "key": "r5",
+              "action": "choose",
+              "seat": "iris",
+              "beat": 3,
+              "bit": 0,
+              "state": "sealed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

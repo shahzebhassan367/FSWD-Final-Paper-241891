@@ -1,0 +1,35 @@
+{
+  "title": "Generated 2",
+  "weights": [
+    3,
+    8,
+    6
+  ],
+  "sendAfter": 1,
+  "worlds": [
+    {
+      "id": "A",
+      "place": "Generated place 1",
+      "iris": "000",
+      "echo": "111",
+      "link": "clear",
+      "tiles": [
+        "++-+",
+        "+++-",
+        "--++"
+      ]
+    },
+    {
+      "id": "B",
+      "place": "Generated place 2",
+      "iris": "000",
+      "echo": "011",
+      "link": "clear",
+      "tiles": [
+        "--X+",
+        "+-XX",
+        "+++X"
+      ]
+    }
+  ]
+}

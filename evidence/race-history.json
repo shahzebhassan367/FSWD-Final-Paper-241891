@@ -1,0 +1,291 @@
+{
+  "beats": 3,
+  "initial": {
+    "phase": "Dreaming",
+    "version": 5,
+    "beat": 3,
+    "sealed": {},
+    "trace": [
+      "00",
+      "00"
+    ],
+    "receipts": {}
+  },
+  "ops": [
+    {
+      "id": "op1",
+      "client": "a",
+      "order": 1,
+      "key": "r5",
+      "actor": "iris",
+      "action": "choose",
+      "args": {
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0
+      },
+      "invoke": 346.6901,
+      "body": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0,
+        "state": "sealed"
+      },
+      "status": 200,
+      "complete": 359.5659
+    },
+    {
+      "id": "op2",
+      "client": "b",
+      "order": 1,
+      "key": "r6",
+      "actor": "echo",
+      "action": "choose",
+      "args": {
+        "key": "r6",
+        "action": "choose",
+        "seat": "echo",
+        "beat": 3,
+        "bit": 1
+      },
+      "invoke": 347.2216,
+      "body": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r6",
+        "action": "choose",
+        "seat": "echo",
+        "beat": 3,
+        "bit": 1,
+        "state": "sealed"
+      },
+      "status": 200,
+      "complete": 366.1062
+    },
+    {
+      "id": "op3",
+      "client": "c",
+      "order": 1,
+      "key": "r7",
+      "actor": "keeper",
+      "action": "publish",
+      "args": {
+        "key": "r7",
+        "action": "publish",
+        "version": 7
+      },
+      "invoke": 347.7397,
+      "status": 409,
+      "body": null,
+      "complete": 362.8471
+    },
+    {
+      "id": "op4",
+      "client": "d",
+      "order": 1,
+      "key": "r8",
+      "actor": "iris",
+      "action": "choose",
+      "args": {
+        "key": "r8",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 1
+      },
+      "invoke": 347.9856,
+      "status": 409,
+      "body": null,
+      "complete": 368.074
+    },
+    {
+      "id": "op5",
+      "client": "a",
+      "order": 2,
+      "key": "r5",
+      "actor": "iris",
+      "action": "choose",
+      "args": {
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0
+      },
+      "invoke": 368.0853,
+      "body": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r5",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 3,
+        "bit": 0,
+        "state": "sealed"
+      },
+      "status": 200,
+      "complete": 371.4648
+    },
+    {
+      "id": "op6",
+      "client": "d",
+      "order": 2,
+      "key": "r9",
+      "actor": "iris",
+      "action": "choose",
+      "args": {
+        "key": "r9",
+        "action": "choose",
+        "seat": "iris",
+        "beat": 2,
+        "bit": 0
+      },
+      "invoke": 371.4772,
+      "status": 409,
+      "body": null,
+      "complete": 374.875
+    },
+    {
+      "id": "op7",
+      "client": "c",
+      "order": 2,
+      "key": "r10",
+      "actor": "keeper",
+      "action": "publish",
+      "args": {
+        "key": "r10",
+        "action": "publish",
+        "version": 7
+      },
+      "invoke": 374.8855,
+      "body": {
+        "accepted": true,
+        "dive": "race-1798798964946",
+        "key": "r10",
+        "action": "publish",
+        "version": 8,
+        "phase": "Published"
+      },
+      "status": 200,
+      "complete": 380.2099
+    },
+    {
+      "id": "op8",
+      "client": "b",
+      "order": 2,
+      "key": null,
+      "actor": "echo",
+      "action": "read",
+      "args": {
+        "action": "read"
+      },
+      "invoke": 380.2228,
+      "body": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "mode": "rehearsal",
+        "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+        "title": "Lantern Canal",
+        "place": "Bell market",
+        "beats": 3,
+        "weights": [
+          1,
+          2,
+          6
+        ],
+        "result": {
+          "total": 9,
+          "broken": false,
+          "reason": null,
+          "eligible": 9,
+          "log": [
+            {
+              "beat": 1,
+              "position": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 2,
+              "position": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "reason": null
+            },
+            {
+              "beat": 3,
+              "position": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 9,
+              "broken": false,
+              "reason": null
+            }
+          ]
+        },
+        "streams": {
+          "iris": "011",
+          "echo": "011",
+          "link": "clear"
+        },
+        "histories": [
+          {
+            "iris": "iris/0//_",
+            "echo": "echo/0//_"
+          },
+          {
+            "iris": "iris/01/0/_",
+            "echo": "echo/01/0/_"
+          },
+          {
+            "iris": "iris/011/00/_",
+            "echo": "echo/011/00/_"
+          }
+        ],
+        "verification": {
+          "followedPolicy": null,
+          "intact": true
+        }
+      },
+      "status": 200,
+      "complete": 384.0165
+    }
+  ],
+  "final": {
+    "phase": "Published",
+    "version": 8,
+    "trace": [
+      "00",
+      "00",
+      "01"
+    ]
+  }
+}

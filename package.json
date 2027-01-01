@@ -13,7 +13,8 @@
     "check": "prettier --check src web scripts tests checker && tsc --noEmit",
     "reconcile": "node dist/reconcile.js",
     "checker": "node checker/verify.cjs",
-    "format": "prettier --write src web scripts tests checker"
+    "format": "prettier --write src web scripts tests checker",
+    "test:browser": "node --test tests/browser/*.test.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.2.16",

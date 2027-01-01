@@ -1,0 +1,58 @@
+[
+  {
+    "world": "A",
+    "expected": "15/2",
+    "outcomes": [
+      {
+        "score": 3,
+        "probability": "1/4"
+      },
+      {
+        "score": 9,
+        "probability": "3/4"
+      }
+    ]
+  },
+  {
+    "world": "B",
+    "expected": "15/2",
+    "outcomes": [
+      {
+        "score": 3,
+        "probability": "1/4"
+      },
+      {
+        "score": 9,
+        "probability": "3/4"
+      }
+    ]
+  },
+  {
+    "world": "C",
+    "expected": "15/2",
+    "outcomes": [
+      {
+        "score": 3,
+        "probability": "1/4"
+      },
+      {
+        "score": 9,
+        "probability": "3/4"
+      }
+    ]
+  },
+  {
+    "world": "D",
+    "expected": "15/2",
+    "outcomes": [
+      {
+        "score": 3,
+        "probability": "1/4"
+      },
+      {
+        "score": 9,
+        "probability": "3/4"
+      }
+    ]
+  }
+]

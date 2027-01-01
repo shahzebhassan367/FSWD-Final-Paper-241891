@@ -1,0 +1,59 @@
+{
+  "pruning": "Only a fracture removes a partial table. A fracture is permanent, so no extension can be safe.",
+  "costs": [
+    {
+      "atlas": "lantern",
+      "channel": "silent",
+      "assignments": 914,
+      "excluded": 138,
+      "vectors": 32,
+      "ms": 3,
+      "heapMiB": 17
+    },
+    {
+      "atlas": "lantern",
+      "channel": "iris",
+      "assignments": 2282,
+      "excluded": 390,
+      "vectors": 60,
+      "ms": 3,
+      "heapMiB": 20
+    },
+    {
+      "atlas": "lantern",
+      "channel": "echo",
+      "assignments": 1874,
+      "excluded": 186,
+      "vectors": 60,
+      "ms": 3,
+      "heapMiB": 16
+    },
+    {
+      "atlas": "tidal",
+      "channel": "silent",
+      "assignments": 15110,
+      "excluded": 4904,
+      "vectors": 174,
+      "ms": 48,
+      "heapMiB": 17
+    },
+    {
+      "atlas": "tidal",
+      "channel": "iris",
+      "assignments": 459694,
+      "excluded": 135320,
+      "vectors": 364,
+      "ms": 747,
+      "heapMiB": 19
+    },
+    {
+      "atlas": "tidal",
+      "channel": "echo",
+      "assignments": 238638,
+      "excluded": 50392,
+      "vectors": 364,
+      "ms": 468,
+      "heapMiB": 20
+    }
+  ]
+}

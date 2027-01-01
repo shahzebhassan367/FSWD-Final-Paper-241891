@@ -1,0 +1,23 @@
+{
+  "conflict": {
+    "beat": 2,
+    "fixed": {
+      "iris/0//_": 1,
+      "echo/0//_": 0
+    },
+    "conflict": [
+      "A"
+    ],
+    "explored": 2,
+    "continuation": null
+  },
+  "continuation": {
+    "beat": 2,
+    "fixed": {
+      "iris/0//_": 0,
+      "echo/0//_": 0
+    },
+    "conflict": null,
+    "continuation": "echo/0//_=0\necho/00/0/_=0\necho/000/00/_=0\necho/01/0/_=0\necho/011/00/_=0\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=0\niris/011/00/_=0"
+  }
+}

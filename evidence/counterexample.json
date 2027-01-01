@@ -1,0 +1,117 @@
+{
+  "claim": "A single pair is always as good as a lottery",
+  "atlas": {
+    "title": "Counterexample",
+    "weights": [
+      1,
+      1
+    ],
+    "sendAfter": 1,
+    "worlds": [
+      {
+        "id": "A",
+        "place": "A",
+        "iris": "00",
+        "echo": "00",
+        "link": "clear",
+        "tiles": [
+          "--++",
+          "+---"
+        ]
+      },
+      {
+        "id": "B",
+        "place": "B",
+        "iris": "00",
+        "echo": "00",
+        "link": "clear",
+        "tiles": [
+          "-+++",
+          "-+++"
+        ]
+      }
+    ]
+  },
+  "certificate": {
+    "format": "lucid-certificate/1",
+    "atlas": "975ffaf4dfaf700a86bd0cfe22f2ce67e838710e842e7a61087f767858ea6e3c",
+    "title": "Counterexample",
+    "channel": "silent",
+    "amended": false,
+    "cases": [
+      {
+        "world": "A",
+        "link": "clear"
+      },
+      {
+        "world": "B",
+        "link": "clear"
+      }
+    ],
+    "safeVectors": 3,
+    "explored": 30,
+    "excluded": 7,
+    "verdict": "Optimal",
+    "pureFloor": 1,
+    "pureTable": "echo/0//_=0\necho/00/0/_=0\niris/0//_=1\niris/00/1/_=0",
+    "value": "3/2",
+    "entries": [
+      {
+        "weight": 1,
+        "probability": "1/2",
+        "policy": {
+          "echo/0//_": 0,
+          "iris/0//_": 1,
+          "echo/00/0/_": 0,
+          "iris/00/1/_": 0
+        },
+        "pay": [
+          2,
+          1
+        ]
+      },
+      {
+        "weight": 1,
+        "probability": "1/2",
+        "policy": {
+          "echo/0//_": 0,
+          "iris/0//_": 1,
+          "echo/00/0/_": 0,
+          "iris/00/1/_": 1
+        },
+        "pay": [
+          1,
+          2
+        ]
+      }
+    ],
+    "q": [
+      "1/2",
+      "1/2"
+    ],
+    "qTickets": [
+      1,
+      1
+    ],
+    "expectations": [
+      "3/2",
+      "3/2"
+    ],
+    "tight": [
+      {
+        "world": "A",
+        "link": "clear"
+      },
+      {
+        "world": "B",
+        "link": "clear"
+      }
+    ],
+    "upperBound": {
+      "value": "3/2",
+      "statement": "Every safe policy averages at most this value against q, therefore so does every lottery, and a minimum never exceeds an average."
+    }
+  },
+  "tried": 10,
+  "smaller": "None: an atlas needs at least two worlds, and two beats of weight at least 1 already give the minimum weight sum of 2."
+}

@@ -1,0 +1,1424 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Lucid",
+    "version": "2.0.0"
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/login": {
+      "post": {
+        "summary": "Sign in",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Login"
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/refresh": {
+      "post": {
+        "summary": "Renew access",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Refresh"
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/logout": {
+      "post": {
+        "summary": "Close the session on every replica",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Process is alive",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "security": []
+      }
+    },
+    "/ready": {
+      "get": {
+        "summary": "Database is reachable",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "security": []
+      }
+    },
+    "/metrics": {
+      "get": {
+        "summary": "Prometheus metrics",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/atlas": {
+      "get": {
+        "summary": "Default atlas",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        }
+      }
+    },
+    "/api/atlases": {
+      "get": {
+        "summary": "List revisions",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        }
+      },
+      "post": {
+        "summary": "Store an atlas (keeper)",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Atlas"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/atlases/{rev}": {
+      "get": {
+        "summary": "Canonical atlas and original bytes",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "rev",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/atlases/{rev}/keeper": {
+      "get": {
+        "summary": "Keeper comparison (keeper)",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "rev",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "channel",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/atlases/{rev}/search": {
+      "get": {
+        "summary": "Policy search at an archive sequence",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "rev",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "channel",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sequence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/atlases/{rev}/corrections": {
+      "get": {
+        "summary": "List corrections (keeper)",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "rev",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "summary": "Append a correction (keeper)",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Correction"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "rev",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/certificates": {
+      "get": {
+        "summary": "List certificates",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        }
+      },
+      "post": {
+        "summary": "Certify (keeper)",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Analysis"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/jobs": {
+      "post": {
+        "summary": "Queue a search (keeper, PostgreSQL)",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Analysis"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/jobs/{job}": {
+      "get": {
+        "summary": "Job progress",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "job",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/jobs/{job}/{verb}": {
+      "post": {
+        "summary": "pause, resume or cancel",
+        "responses": {
+          "201": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "job",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "verb",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}": {
+      "get": {
+        "summary": "Permitted projection",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "beat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      },
+      "post": {
+        "summary": "Submit a command",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Command"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/receipt/{key}": {
+      "get": {
+        "summary": "Was this key received?",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/feed": {
+      "get": {
+        "summary": "Server-sent projections",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/events": {
+      "get": {
+        "summary": "Journal",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/bulletins": {
+      "get": {
+        "summary": "Contiguous projections",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sequence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/interpretation": {
+      "get": {
+        "summary": "Original and corrected scores",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sequence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/evidence": {
+      "get": {
+        "summary": "One beat at one sequence",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "beat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sequence",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/notes": {
+      "get": {
+        "summary": "Annotations",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "summary": "Add or remove an annotation",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Note"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/plan": {
+      "get": {
+        "summary": "Search the default atlas",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "channel",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/check": {
+      "post": {
+        "summary": "Evaluate a policy",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Check"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/api/dive/{id}/mix": {
+      "post": {
+        "summary": "Evaluate a lottery",
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Malformed input"
+          },
+          "401": {
+            "description": "Invalid or closed session"
+          },
+          "403": {
+            "description": "Insufficient authority"
+          },
+          "409": {
+            "description": "Conflicting decision"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Mix"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "Login": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "password"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "iris",
+              "echo",
+              "keeper"
+            ]
+          },
+          "password": {
+            "type": "string"
+          }
+        }
+      },
+      "Refresh": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "refresh"
+        ],
+        "properties": {
+          "refresh": {
+            "type": "string"
+          }
+        }
+      },
+      "Atlas": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          }
+        }
+      },
+      "Analysis": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "channel"
+        ],
+        "properties": {
+          "atlas": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "silent",
+              "iris",
+              "echo"
+            ]
+          },
+          "amended": {
+            "type": "boolean"
+          }
+        }
+      },
+      "Correction": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "world",
+          "first",
+          "end",
+          "tiles",
+          "reason"
+        ],
+        "properties": {
+          "world": {
+            "type": "string"
+          },
+          "first": {
+            "type": "integer"
+          },
+          "end": {
+            "type": "integer"
+          },
+          "tiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      },
+      "Note": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tag",
+          "beat",
+          "text",
+          "op",
+          "seen"
+        ],
+        "properties": {
+          "tag": {
+            "type": "string"
+          },
+          "beat": {
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          },
+          "op": {
+            "type": "string",
+            "enum": [
+              "add",
+              "remove"
+            ]
+          },
+          "seen": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "Check": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "channel",
+          "policy"
+        ],
+        "properties": {
+          "atlas": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "silent",
+              "iris",
+              "echo"
+            ]
+          },
+          "policy": {
+            "type": "object"
+          }
+        }
+      },
+      "Mix": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "channel",
+          "entries"
+        ],
+        "properties": {
+          "atlas": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "silent",
+              "iris",
+              "echo"
+            ]
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      },
+      "Command": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "key",
+              "action",
+              "version",
+              "world",
+              "channel"
+            ],
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "action": {
+                "const": "open"
+              },
+              "version": {
+                "type": "integer"
+              },
+              "world": {
+                "type": "string"
+              },
+              "channel": {
+                "type": "string",
+                "enum": [
+                  "silent",
+                  "iris",
+                  "echo"
+                ]
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "rehearsal",
+                  "official"
+                ]
+              },
+              "atlas": {
+                "type": "string"
+              },
+              "certificate": {
+                "type": "string"
+              },
+              "testTicket": {
+                "type": "integer"
+              },
+              "parent": {
+                "type": "string"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "key",
+              "action",
+              "seat",
+              "beat",
+              "bit"
+            ],
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "action": {
+                "const": "choose"
+              },
+              "seat": {
+                "type": "string",
+                "enum": [
+                  "iris",
+                  "echo"
+                ]
+              },
+              "beat": {
+                "type": "integer"
+              },
+              "bit": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  1
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "key",
+              "action",
+              "version"
+            ],
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "action": {
+                "const": "publish"
+              },
+              "version": {
+                "type": "integer"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

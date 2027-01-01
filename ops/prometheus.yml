@@ -4,3 +4,5 @@ scrape_configs:
   - job_name: lucid
     static_configs:
       - targets: ['east:3000', 'west:3000']
+rule_files:
+  - /etc/prometheus/alerts.yml

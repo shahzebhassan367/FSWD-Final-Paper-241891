@@ -1,0 +1,81 @@
+{
+  "original": {
+    "total": 5,
+    "broken": false,
+    "reason": null,
+    "eligible": 5,
+    "log": [
+      {
+        "beat": 1,
+        "position": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "reason": null
+      },
+      {
+        "beat": 2,
+        "position": 1,
+        "tile": "+",
+        "points": 5,
+        "total": 5,
+        "broken": false,
+        "reason": null
+      }
+    ]
+  },
+  "irisSecondChoiceChanged": {
+    "total": 0,
+    "broken": true,
+    "reason": "Beat 2: X tile",
+    "eligible": null,
+    "log": [
+      {
+        "beat": 1,
+        "position": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "reason": null
+      },
+      {
+        "beat": 2,
+        "position": 3,
+        "tile": "X",
+        "points": 0,
+        "total": 0,
+        "broken": true,
+        "reason": "Beat 2: X tile"
+      }
+    ]
+  },
+  "secondWorld": {
+    "total": 0,
+    "broken": true,
+    "reason": "Beats 1 and 2: two consecutive misses",
+    "eligible": null,
+    "log": [
+      {
+        "beat": 1,
+        "position": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "reason": null
+      },
+      {
+        "beat": 2,
+        "position": 1,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": true,
+        "reason": "Beats 1 and 2: two consecutive misses"
+      }
+    ]
+  },
+  "explanation": "World B changes tile 2 position 01 from + to -. Both signal strings and both seats' histories stay equal, so neither guide can tell A from B before publication."
+}
