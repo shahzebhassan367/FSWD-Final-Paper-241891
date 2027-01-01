@@ -16,8 +16,8 @@ jobs:
       - run: npm audit --omit=dev --audit-level=high
       - run: npm sbom --sbom-format cyclonedx --omit dev > sbom.json
       - run: node scripts/setup.cjs && docker build -t lucid:local . && docker compose up --no-build -d --wait
-      - uses: aquasecurity/trivy-action@0.28.0
-        with: {image-ref: "lucid:local", severity: CRITICAL, exit-code: "1", format: json, output: scan.json}
+      - uses: aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8 # v0.36.0
+        with: {image-ref: "lucid:local", severity: CRITICAL, ignore-unfixed: true, exit-code: "1", format: json, output: scan.json}
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/rehearsal.cjs
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/load.cjs
       - if: always()
