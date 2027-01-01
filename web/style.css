@@ -1,0 +1,171 @@
+body {
+  background: #f4f1e6;
+  color: #1c302e;
+  font: 16px/1.58 system-ui;
+}
+main {
+  max-width: 1060px;
+  margin: 3vh auto;
+  padding: 24px;
+}
+.login {
+  max-width: 460px;
+  margin-top: 11vh;
+}
+h1 {
+  font: clamp(36px, 6vw, 65px) Georgia;
+  letter-spacing: -0.04em;
+  margin: 26px 0;
+}
+h2 {
+  font: 30px Georgia;
+}
+b {
+  font: 700 14px monospace;
+  letter-spacing: 0.09em;
+}
+header,
+.bar {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #bfbcae;
+  padding-bottom: 10px;
+}
+nav {
+  margin: 18px 0;
+}
+.slots,
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.columns {
+  margin: 18px 0;
+}
+article,
+section {
+  background: #fffdf5;
+  border: 1px solid #d6cfbc;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+article {
+  min-height: 146px;
+  border-top: 5px double #bbb;
+}
+.on {
+  background: #193d38;
+  color: white;
+  border-color: #d69f6a;
+}
+code,
+a,
+[role="alert"] {
+  color: #9a371c;
+}
+label,
+input,
+select {
+  display: block;
+  margin: 0.55rem 0;
+  width: 100%;
+}
+select,
+input,
+button {
+  border: 1px solid #958972;
+  padding: 9px 14px;
+  background: #fffdf5;
+  color: #162c2b;
+  border-radius: 4px;
+}
+button {
+  margin: 5px 6px 5px 0;
+}
+button[aria-current="true"],
+button:hover,
+form button {
+  background: #963a24;
+  color: white;
+}
+button:disabled {
+  opacity: 0.55;
+}
+.bar select,
+fieldset select {
+  width: auto;
+  display: inline-block;
+  margin-right: 10px;
+}
+details {
+  margin: 16px 0;
+}
+body {
+  background: #10172b;
+  color: #e8eaf8;
+}
+h1,
+h2 {
+  color: #c4b7ff;
+}
+article,
+section {
+  background: #202b46;
+  border: 1px solid #384463;
+  border-radius: 12px;
+  margin: 18px 0;
+}
+button,
+select,
+input {
+  background: #293650;
+  color: #f0f4fb;
+  border: 1px solid #516489;
+}
+button:hover,
+button[aria-current="true"],
+form button {
+  background: #78e4cb;
+  color: #122437;
+}
+code,
+a {
+  color: #88e7de;
+}
+[role="alert"] {
+  color: #ffd2ab;
+}
+.wave {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+.wave span {
+  padding: 10px 18px;
+  font-size: 26px;
+  border-radius: 8px;
+}
+.high {
+  background: #74dfc5;
+  color: #091830;
+}
+.low {
+  background: #bdacf2;
+  color: #0f1732;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+}
+th,
+td {
+  white-space: nowrap;
+  padding: 6px 12px;
+  border-bottom: 1px solid #43506a;
+}

@@ -1,0 +1,95 @@
+{
+  "title": "The Rooms Below the Tide",
+  "weights": [
+    2,
+    5,
+    3
+  ],
+  "sendAfter": 1,
+  "worlds": [
+    {
+      "id": "K",
+      "place": "The bakery",
+      "iris": "001",
+      "echo": "101",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "-++-",
+        "++X+"
+      ]
+    },
+    {
+      "id": "L",
+      "place": "The loom",
+      "iris": "001",
+      "echo": "010",
+      "link": "lost",
+      "tiles": [
+        "+--+",
+        "+--+",
+        "-++-"
+      ]
+    },
+    {
+      "id": "M",
+      "place": "The jetty",
+      "iris": "110",
+      "echo": "101",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "+--+",
+        "-++-"
+      ]
+    },
+    {
+      "id": "N",
+      "place": "The cistern",
+      "iris": "110",
+      "echo": "010",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "+--+",
+        "++X+"
+      ]
+    },
+    {
+      "id": "P",
+      "place": "The fig tree",
+      "iris": "101",
+      "echo": "001",
+      "link": "lost",
+      "tiles": [
+        "+--+",
+        "+--+",
+        "-++-"
+      ]
+    },
+    {
+      "id": "Q",
+      "place": "The kilns",
+      "iris": "001",
+      "echo": "001",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "-++-",
+        "++X+"
+      ]
+    },
+    {
+      "id": "R",
+      "place": "The lost stair",
+      "iris": "001",
+      "echo": "010",
+      "link": "lost",
+      "tiles": [
+        "+--+",
+        "+--+",
+        "+--+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "action": "open",
+    "world": "L",
+    "channel": "echo"
+  },
+  {
+    "action": "choose",
+    "seat": "iris",
+    "bit": 0
+  },
+  {
+    "action": "choose",
+    "seat": "echo",
+    "bit": 0
+  },
+  {
+    "action": "choose",
+    "seat": "echo",
+    "bit": 1
+  },
+  {
+    "action": "choose",
+    "seat": "iris",
+    "bit": 1
+  },
+  {
+    "action": "choose",
+    "seat": "iris",
+    "bit": 1
+  },
+  {
+    "action": "choose",
+    "seat": "echo",
+    "bit": 0
+  },
+  {
+    "action": "publish"
+  }
+]

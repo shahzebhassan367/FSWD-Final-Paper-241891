@@ -1,0 +1,11 @@
+{
+ "title":"Lantern Canal",
+ "weights":[1,2,6],
+ "sendAfter":2,
+ "worlds":[
+ {"id":"A","place":"Clock steps","iris":"000","echo":"000","link":"clear","tiles":["+XX+","++-+","+--+"]},
+ {"id":"B","place":"Orchard","iris":"000","echo":"011","link":"clear","tiles":["+XX+","++-+","+--+"]},
+ {"id":"C","place":"East ferry","iris":"011","echo":"000","link":"clear","tiles":["+XX+","++-+","+--+"]},
+ {"id":"D","place":"Bell market","iris":"011","echo":"011","link":"clear","tiles":["+XX+","++-+","-++-"]}
+ ]
+}
