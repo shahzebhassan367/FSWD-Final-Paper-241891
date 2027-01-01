@@ -1,0 +1,197 @@
+{
+  "rows": [
+    {
+      "iris": 0,
+      "echo": 0,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 0,
+      "echo": 1,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 0,
+      "echo": 2,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        9,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 0,
+      "echo": 3,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        9,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 1,
+      "echo": 0,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        3,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 1,
+      "echo": 1,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        3,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 1,
+      "echo": 2,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        3,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 1,
+      "echo": 3,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        3,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 2,
+      "echo": 0,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 2,
+      "echo": 1,
+      "chance": "1/16",
+      "pay": [
+        9,
+        9,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 2,
+      "echo": 2,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        9,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 2,
+      "echo": 3,
+      "chance": "1/16",
+      "pay": [
+        9,
+        3,
+        9,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 3,
+      "echo": 0,
+      "chance": "1/16",
+      "pay": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 3,
+      "echo": 1,
+      "chance": "1/16",
+      "pay": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "safe": true
+    },
+    {
+      "iris": 3,
+      "echo": 2,
+      "chance": "1/16",
+      "pay": [
+        3,
+        9,
+        9,
+        9
+      ],
+      "safe": true
+    },
+    {
+      "iris": 3,
+      "echo": 3,
+      "chance": "1/16",
+      "pay": [
+        3,
+        9,
+        9,
+        9
+      ],
+      "safe": true
+    }
+  ],
+  "safe": true
+}

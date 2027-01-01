@@ -4,7 +4,7 @@ const input = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 let s = opening();
 const timeline = [];
 for (const row of input) {
-  s = decide(s, row.command, row.actor);
+  s = decide(s, row.command, row.actor, undefined, row.snapshot?.draw);
   const views = Object.fromEntries(
     ["keeper", "iris", "echo"].map((role) => [role, project(s, role)]),
   );

@@ -1,0 +1,380 @@
+{
+  "retrySame": true,
+  "draw1": 0,
+  "secondOpen": 409,
+  "refusals": {
+    "wrongSeat": 403,
+    "malformed": 400,
+    "badToken": 401
+  },
+  "views": [
+    {
+      "seat": "iris",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 1,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "0",
+        "own": "",
+        "message": "_",
+        "key": "iris/0//_"
+      },
+      "table": {
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "instruction": {
+        "key": "iris/0//_",
+        "bit": 0
+      }
+    },
+    {
+      "seat": "echo",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 1,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "0",
+        "own": "",
+        "message": "_",
+        "key": "echo/0//_"
+      },
+      "table": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0
+      },
+      "instruction": {
+        "key": "echo/0//_",
+        "bit": 0
+      }
+    },
+    {
+      "seat": "iris",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 2,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "01",
+        "own": "0",
+        "message": "_",
+        "key": "iris/01/0/_"
+      },
+      "table": {
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "instruction": {
+        "key": "iris/01/0/_",
+        "bit": 0
+      }
+    },
+    {
+      "seat": "echo",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 2,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "01",
+        "own": "0",
+        "message": "_",
+        "key": "echo/01/0/_"
+      },
+      "table": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0
+      },
+      "instruction": {
+        "key": "echo/01/0/_",
+        "bit": 0
+      }
+    },
+    {
+      "seat": "iris",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 3,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "011",
+        "own": "00",
+        "message": "_",
+        "key": "iris/011/00/_"
+      },
+      "table": {
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "instruction": {
+        "key": "iris/011/00/_",
+        "bit": 0
+      }
+    },
+    {
+      "seat": "echo",
+      "phase": "Dreaming",
+      "channel": "silent",
+      "mode": "official",
+      "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+      "title": "Lantern Canal",
+      "beat": 3,
+      "beats": 3,
+      "submitted": false,
+      "ownPending": null,
+      "signal": {
+        "prefix": "011",
+        "own": "00",
+        "message": "_",
+        "key": "echo/011/00/_"
+      },
+      "table": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0
+      },
+      "instruction": {
+        "key": "echo/011/00/_",
+        "bit": 0
+      }
+    }
+  ],
+  "published": {
+    "phase": "Published",
+    "version": 8,
+    "world": "D",
+    "channel": "silent",
+    "trace": [
+      {
+        "iris": 0,
+        "echo": 0
+      },
+      {
+        "iris": 0,
+        "echo": 0
+      },
+      {
+        "iris": 0,
+        "echo": 0
+      }
+    ],
+    "pending": {},
+    "mode": "official",
+    "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+    "draw": {
+      "method": "test",
+      "certificate": "5a83319c6d2d2cdccdbd59d9d2b691e8657b6ad539f293284ceba2ae486d29a2",
+      "value": "15/2",
+      "tickets": 4,
+      "ticket": 0,
+      "intervals": [
+        {
+          "entry": 0,
+          "from": 0,
+          "to": 1
+        },
+        {
+          "entry": 1,
+          "from": 1,
+          "to": 2
+        },
+        {
+          "entry": 2,
+          "from": 2,
+          "to": 3
+        },
+        {
+          "entry": 3,
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "entry": 0,
+      "entries": [
+        {
+          "weight": 1,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 0,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        {
+          "weight": 1,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 0,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 1
+          }
+        },
+        {
+          "weight": 1,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        {
+          "weight": 1,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 1,
+            "iris/011/00/_": 0
+          }
+        }
+      ],
+      "policy": {
+        "echo/0//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "worldBoundFirst": "D"
+    },
+    "title": "Lantern Canal",
+    "place": "Bell market",
+    "beats": 3,
+    "weights": [
+      1,
+      2,
+      6
+    ],
+    "result": {
+      "total": 3,
+      "broken": false,
+      "reason": null,
+      "eligible": 3,
+      "log": [
+        {
+          "beat": 1,
+          "position": 0,
+          "tile": "+",
+          "points": 1,
+          "total": 1,
+          "broken": false,
+          "reason": null
+        },
+        {
+          "beat": 2,
+          "position": 0,
+          "tile": "+",
+          "points": 2,
+          "total": 3,
+          "broken": false,
+          "reason": null
+        },
+        {
+          "beat": 3,
+          "position": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 3,
+          "broken": false,
+          "reason": null
+        }
+      ]
+    },
+    "streams": {
+      "iris": "011",
+      "echo": "011",
+      "link": "clear"
+    },
+    "histories": [
+      {
+        "iris": "iris/0//_",
+        "echo": "echo/0//_"
+      },
+      {
+        "iris": "iris/01/0/_",
+        "echo": "echo/01/0/_"
+      },
+      {
+        "iris": "iris/011/00/_",
+        "echo": "echo/011/00/_"
+      }
+    ],
+    "verification": {
+      "followedPolicy": true,
+      "intact": true
+    }
+  }
+}

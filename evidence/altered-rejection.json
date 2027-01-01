@@ -1,0 +1,30 @@
+{
+  "verdict": "REJECTED",
+  "firstRejected": "lower bound: A/clear expects at least 8",
+  "passed": [
+    "format is supported",
+    "certificate names this atlas revision",
+    "mode is valid",
+    "case order covers every world and permitted link state",
+    "claimed safe vector count 32 equals reconstructed 32",
+    "verdict is Optimal",
+    "value is reduced",
+    "ticket counts are positive integers",
+    "policy 1 is a deterministic bit table",
+    "policy 1 is complete and intact in every case",
+    "policy 1 score vector is 9,9,9,3",
+    "policy 1 probability matches its tickets",
+    "policy 2 is a deterministic bit table",
+    "policy 2 is complete and intact in every case",
+    "policy 2 score vector is 9,9,3,9",
+    "policy 2 probability matches its tickets",
+    "policy 3 is a deterministic bit table",
+    "policy 3 is complete and intact in every case",
+    "policy 3 score vector is 9,3,9,9",
+    "policy 3 probability matches its tickets",
+    "policy 4 is a deterministic bit table",
+    "policy 4 is complete and intact in every case",
+    "policy 4 score vector is 3,9,9,9",
+    "policy 4 probability matches its tickets"
+  ]
+}

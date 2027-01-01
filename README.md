@@ -56,12 +56,26 @@ Use fresh shells to return to Lantern Canal. The smoke client operates the canal
 
 ## Policy laboratory
 
-Build before using the offline tools. The laboratory reads the named atlas independently of the deployed service. Use silent, iris or echo as the channel.
+Build first. Channels are silent, iris and echo.
 
     node scripts/lab.cjs data/lantern.json silent catalogue
-    node scripts/lab.cjs data/lantern.json silent lottery 1000 > draw.json
-    node scripts/lab.cjs data/lantern.json silent check draw.json
-    node scripts/lab.cjs data/tidal.json echo catalogue
+    node scripts/lab.cjs data/lantern.json silent lottery > cert.json
+    node scripts/lab.cjs data/tidal.json iris amended > amended.json
+    node scripts/lab.cjs data/lantern.json silent keeper
+    node scripts/lab.cjs data/lantern.json silent map
+    node scripts/lab.cjs data/lantern.json silent dispute "2:iris/0//_=1,echo/0//_=0"
+    node checker/verify.cjs data/lantern.json cert.json
+    node checker/verify.cjs data/lantern.json evidence/certificates/altered.json
+
+The checker imports nothing from src or dist. With a server running, `node scripts/evidence.cjs` regenerates the evidence files.
+
+## Command protocol (changed from the starter)
+
+- `open` and `publish` carry `version`. `choose` carries `beat` instead, because the version moves when the partner acts.
+- The command files are unchanged: the field client adds the beat or version to each row.
+- A POST returns a receipt, not a projection. Read the dive with GET. Repeating the same key and command returns the original receipt.
+- Guides replay a private view with `?beat=n`. Only the keeper, or anyone after publication, can use `?at=version`.
+- Access tokens last five minutes. Use POST /refresh and POST /logout.
 
 The web folder contains the React application. The src folder contains the domain, HTTP service, database and worker. The scripts folder contains local clients. Keep exported records and private settings separate from the release.
 
@@ -74,7 +88,7 @@ Use Docker with Compose v2. In a fresh working copy run these commands.
     docker compose up --no-build -d --wait
     docker compose ps
 
-Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Lucid dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
+Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Lucid dashboard. Prometheus runs at http://127.0.0.1:9090/. The first replica runs the TypeORM migration under a lock. Stop the stack with docker compose down to retain the database.
 
 Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:8080 in bash or $env:BASE_URL="http://127.0.0.1:8080" in PowerShell. Run network clients as follows.
 

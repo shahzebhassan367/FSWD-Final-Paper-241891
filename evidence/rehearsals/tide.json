@@ -1,0 +1,360 @@
+[
+  {
+    "seq": 1,
+    "dive": "stair",
+    "version": 1,
+    "actor": "keeper",
+    "key": "991ea514-104a-415b-aa38-9be6002cb6bc",
+    "seat": null,
+    "beat": null,
+    "command": {
+      "key": "991ea514-104a-415b-aa38-9be6002cb6bc",
+      "action": "open",
+      "version": 0,
+      "world": "L",
+      "channel": "echo"
+    },
+    "meaning": "[\"open\",[\"channel\",\"echo\"],[\"version\",0],[\"world\",\"L\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "991ea514-104a-415b-aa38-9be6002cb6bc",
+      "action": "open",
+      "version": 1,
+      "phase": "Dreaming"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 1,
+      "world": "L",
+      "channel": "echo",
+      "trace": [],
+      "pending": {},
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.085Z"
+  },
+  {
+    "seq": 2,
+    "dive": "stair",
+    "version": 2,
+    "actor": "iris",
+    "key": "4c371f72-9861-4896-9d14-984518f40554",
+    "seat": "iris",
+    "beat": 1,
+    "command": {
+      "key": "4c371f72-9861-4896-9d14-984518f40554",
+      "action": "choose",
+      "beat": 1,
+      "seat": "iris",
+      "bit": 0
+    },
+    "meaning": "[\"choose\",[\"beat\",1],[\"bit\",0],[\"seat\",\"iris\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "4c371f72-9861-4896-9d14-984518f40554",
+      "action": "choose",
+      "seat": "iris",
+      "beat": 1,
+      "bit": 0,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 2,
+      "world": "L",
+      "channel": "echo",
+      "trace": [],
+      "pending": {
+        "iris": 0
+      },
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.097Z"
+  },
+  {
+    "seq": 3,
+    "dive": "stair",
+    "version": 3,
+    "actor": "echo",
+    "key": "1ac67472-7a85-4f41-896a-5e99b283de6a",
+    "seat": "echo",
+    "beat": 1,
+    "command": {
+      "key": "1ac67472-7a85-4f41-896a-5e99b283de6a",
+      "action": "choose",
+      "beat": 1,
+      "seat": "echo",
+      "bit": 0
+    },
+    "meaning": "[\"choose\",[\"beat\",1],[\"bit\",0],[\"seat\",\"echo\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "1ac67472-7a85-4f41-896a-5e99b283de6a",
+      "action": "choose",
+      "seat": "echo",
+      "beat": 1,
+      "bit": 0,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 3,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.105Z"
+  },
+  {
+    "seq": 4,
+    "dive": "stair",
+    "version": 4,
+    "actor": "echo",
+    "key": "1dbc9306-fd66-40c4-b4a9-7be231ebbbf9",
+    "seat": "echo",
+    "beat": 2,
+    "command": {
+      "key": "1dbc9306-fd66-40c4-b4a9-7be231ebbbf9",
+      "action": "choose",
+      "beat": 2,
+      "seat": "echo",
+      "bit": 1
+    },
+    "meaning": "[\"choose\",[\"beat\",2],[\"bit\",1],[\"seat\",\"echo\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "1dbc9306-fd66-40c4-b4a9-7be231ebbbf9",
+      "action": "choose",
+      "seat": "echo",
+      "beat": 2,
+      "bit": 1,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 4,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {
+        "echo": 1
+      },
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.111Z"
+  },
+  {
+    "seq": 5,
+    "dive": "stair",
+    "version": 5,
+    "actor": "iris",
+    "key": "a708225a-99da-4ef5-9895-7ff4167d841c",
+    "seat": "iris",
+    "beat": 2,
+    "command": {
+      "key": "a708225a-99da-4ef5-9895-7ff4167d841c",
+      "action": "choose",
+      "beat": 2,
+      "seat": "iris",
+      "bit": 1
+    },
+    "meaning": "[\"choose\",[\"beat\",2],[\"bit\",1],[\"seat\",\"iris\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "a708225a-99da-4ef5-9895-7ff4167d841c",
+      "action": "choose",
+      "seat": "iris",
+      "beat": 2,
+      "bit": 1,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 5,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        }
+      ],
+      "pending": {},
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.118Z"
+  },
+  {
+    "seq": 6,
+    "dive": "stair",
+    "version": 6,
+    "actor": "iris",
+    "key": "f6471499-d8fa-400a-9855-31677c99c1b6",
+    "seat": "iris",
+    "beat": 3,
+    "command": {
+      "key": "f6471499-d8fa-400a-9855-31677c99c1b6",
+      "action": "choose",
+      "beat": 3,
+      "seat": "iris",
+      "bit": 1
+    },
+    "meaning": "[\"choose\",[\"beat\",3],[\"bit\",1],[\"seat\",\"iris\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "f6471499-d8fa-400a-9855-31677c99c1b6",
+      "action": "choose",
+      "seat": "iris",
+      "beat": 3,
+      "bit": 1,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 6,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        }
+      ],
+      "pending": {
+        "iris": 1
+      },
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.125Z"
+  },
+  {
+    "seq": 7,
+    "dive": "stair",
+    "version": 7,
+    "actor": "echo",
+    "key": "c53452d4-0d5e-48ed-bc2b-3929a36c10d8",
+    "seat": "echo",
+    "beat": 3,
+    "command": {
+      "key": "c53452d4-0d5e-48ed-bc2b-3929a36c10d8",
+      "action": "choose",
+      "beat": 3,
+      "seat": "echo",
+      "bit": 0
+    },
+    "meaning": "[\"choose\",[\"beat\",3],[\"bit\",0],[\"seat\",\"echo\"]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "c53452d4-0d5e-48ed-bc2b-3929a36c10d8",
+      "action": "choose",
+      "seat": "echo",
+      "beat": 3,
+      "bit": 0,
+      "state": "sealed"
+    },
+    "snapshot": {
+      "phase": "Awake",
+      "version": 7,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        },
+        {
+          "iris": 1,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.132Z"
+  },
+  {
+    "seq": 8,
+    "dive": "stair",
+    "version": 8,
+    "actor": "keeper",
+    "key": "b172ba9a-aa1b-49bb-9e26-4dbfd6a4c21e",
+    "seat": null,
+    "beat": null,
+    "command": {
+      "key": "b172ba9a-aa1b-49bb-9e26-4dbfd6a4c21e",
+      "action": "publish",
+      "version": 7
+    },
+    "meaning": "[\"publish\",[\"version\",7]]",
+    "receipt": {
+      "accepted": true,
+      "dive": "stair",
+      "key": "b172ba9a-aa1b-49bb-9e26-4dbfd6a4c21e",
+      "action": "publish",
+      "version": 8,
+      "phase": "Published"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 8,
+      "world": "L",
+      "channel": "echo",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 1,
+          "echo": 1
+        },
+        {
+          "iris": 1,
+          "echo": 0
+        }
+      ],
+      "pending": {},
+      "mode": "rehearsal",
+      "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac"
+    },
+    "at": "2027-01-01T10:06:31.139Z"
+  }
+]

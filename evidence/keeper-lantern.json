@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "world": "A",
+      "score": 9,
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ]
+    },
+    {
+      "world": "B",
+      "score": 9,
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ]
+    },
+    {
+      "world": "C",
+      "score": 9,
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ]
+    },
+    {
+      "world": "D",
+      "score": 9,
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 1
+        }
+      ]
+    }
+  ],
+  "impossible": [],
+  "value": 9,
+  "violation": {
+    "beat": 3,
+    "key": "echo/011/00/_",
+    "first": {
+      "world": "B",
+      "bit": 0
+    },
+    "second": {
+      "world": "D",
+      "bit": 1
+    }
+  }
+}

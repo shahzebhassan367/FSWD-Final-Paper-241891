@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const base = process.env.BASE_URL || "http://127.0.0.1:3000";
-async function request(path, token, body) {
-  const r = await fetch(base + "/" + path, {
+async function request(path, token, body, origin = base) {
+  const r = await fetch(origin + "/" + path, {
     headers: {
       "Content-Type": "application/json",
       Authorization: "Bearer " + token,
@@ -22,6 +22,10 @@ async function login(name) {
     })
   ).token;
 }
+/**
+ * Translate a recorded command file into the protocol. Keeper actions carry the
+ * journal version; choices carry the beat, which never reveals the partner.
+ */
 async function field(actions, id) {
   const tokens = {
     iris: await login("iris"),
@@ -29,19 +33,23 @@ async function field(actions, id) {
     keeper: await login("keeper"),
   };
   const path = "api/dive/" + id;
-  let s = await request(path, tokens.iris);
-  if (s.version !== 0) throw Error("Choose an unopened dive");
+  if ((await request(path, tokens.iris)).phase !== "Asleep")
+    throw Error("Choose an unopened dive");
+  const done = { iris: 0, echo: 0 };
+  let version = 0;
   for (const cmd of actions) {
     const role = cmd.seat || "keeper";
-    s = await request(path, tokens[role], {
-      ...cmd,
-      key: crypto.randomUUID(),
-      version: s.version,
-    });
+    const reference = cmd.seat ? { beat: ++done[role] } : { version };
+    const body = { ...cmd, key: crypto.randomUUID(), ...reference };
+    const r = await request(path, tokens[role], body);
+    assert.equal(r.accepted, true);
+    version++;
   }
   const rows = await request(path + "/events", tokens.keeper);
-  assert.equal(rows.length, s.version);
-  console.log(id, s.phase, rows.length);
+  assert.equal(rows.length, version);
+  const final = await request(path, tokens.echo);
+  assert.equal(final.phase, "Published");
+  console.log(id, final.phase, rows.length, "score", final.result.eligible);
   return rows;
 }
 module.exports = { request, login, field };

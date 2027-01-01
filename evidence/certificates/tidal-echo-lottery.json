@@ -1,0 +1,153 @@
+{
+  "format": "lucid-certificate/1",
+  "atlas": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac",
+  "title": "The Rooms Below the Tide",
+  "channel": "echo",
+  "amended": false,
+  "cases": [
+    {
+      "world": "K",
+      "link": "clear"
+    },
+    {
+      "world": "L",
+      "link": "lost"
+    },
+    {
+      "world": "M",
+      "link": "clear"
+    },
+    {
+      "world": "N",
+      "link": "clear"
+    },
+    {
+      "world": "P",
+      "link": "lost"
+    },
+    {
+      "world": "Q",
+      "link": "clear"
+    },
+    {
+      "world": "R",
+      "link": "lost"
+    }
+  ],
+  "safeVectors": 364,
+  "explored": 238638,
+  "excluded": 50392,
+  "verdict": "Optimal",
+  "pureFloor": 7,
+  "pureTable": "echo/0//_=0\necho/00/0/_=0\necho/001/00/_=0\necho/01/0/_=0\necho/010/00/_=0\necho/1//_=0\necho/10/0/_=0\necho/101/00/_=1\niris/0//_=0\niris/00/0/0=1\niris/00/0/?=0\niris/001/00/?=0\niris/001/01/0=0\niris/1//_=0\niris/10/0/?=0\niris/101/00/?=1\niris/11/0/0=0\niris/110/00/0=0",
+  "value": "17/2",
+  "entries": [
+    {
+      "weight": 1,
+      "probability": "1/2",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/1//_": 0,
+        "iris/0//_": 0,
+        "iris/1//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "echo/10/0/_": 0,
+        "iris/00/0/0": 1,
+        "iris/00/0/?": 0,
+        "iris/10/0/?": 0,
+        "iris/11/0/0": 0,
+        "echo/001/00/_": 0,
+        "echo/010/00/_": 0,
+        "echo/101/00/_": 1,
+        "iris/001/00/?": 0,
+        "iris/001/01/0": 0,
+        "iris/101/00/?": 1,
+        "iris/110/00/0": 0
+      },
+      "pay": [
+        10,
+        7,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "weight": 1,
+      "probability": "1/2",
+      "policy": {
+        "echo/0//_": 0,
+        "echo/1//_": 0,
+        "iris/0//_": 0,
+        "iris/1//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "echo/10/0/_": 0,
+        "iris/00/0/0": 1,
+        "iris/00/0/?": 0,
+        "iris/10/0/?": 0,
+        "iris/11/0/0": 0,
+        "echo/001/00/_": 0,
+        "echo/010/00/_": 0,
+        "echo/101/00/_": 1,
+        "iris/001/00/?": 1,
+        "iris/001/01/0": 0,
+        "iris/101/00/?": 1,
+        "iris/110/00/0": 0
+      },
+      "pay": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        7
+      ]
+    }
+  ],
+  "q": [
+    "0",
+    "1/2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2"
+  ],
+  "qTickets": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "expectations": [
+    "10",
+    "17/2",
+    "10",
+    "10",
+    "10",
+    "10",
+    "17/2"
+  ],
+  "tight": [
+    {
+      "world": "L",
+      "link": "lost"
+    },
+    {
+      "world": "R",
+      "link": "lost"
+    }
+  ],
+  "upperBound": {
+    "value": "17/2",
+    "statement": "Every safe policy averages at most this value against q, therefore so does every lottery, and a minimum never exceeds an average."
+  }
+}

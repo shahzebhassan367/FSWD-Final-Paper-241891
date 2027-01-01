@@ -1,0 +1,162 @@
+{
+  "format": "lucid-certificate/1",
+  "atlas": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+  "title": "Lantern Canal",
+  "channel": "silent",
+  "amended": false,
+  "cases": [
+    {
+      "world": "A",
+      "link": "clear"
+    },
+    {
+      "world": "B",
+      "link": "clear"
+    },
+    {
+      "world": "C",
+      "link": "clear"
+    },
+    {
+      "world": "D",
+      "link": "clear"
+    }
+  ],
+  "safeVectors": 32,
+  "explored": 914,
+  "excluded": 138,
+  "verdict": "Optimal",
+  "pureFloor": 3,
+  "pureTable": "echo/0//_=0\necho/00/0/_=0\necho/000/00/_=0\necho/01/0/_=0\necho/011/00/_=0\niris/0//_=0\niris/00/0/_=0\niris/000/00/_=0\niris/01/0/_=0\niris/011/00/_=0",
+  "value": "15/2",
+  "entries": [
+    {
+      "weight": 1,
+      "probability": "1/4",
+      "policy": {
+        "echo/0//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "pay": [
+        9,
+        9,
+        9,
+        3
+      ]
+    },
+    {
+      "weight": 1,
+      "probability": "1/4",
+      "policy": {
+        "echo/0//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 0,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 1
+      },
+      "pay": [
+        9,
+        9,
+        3,
+        9
+      ]
+    },
+    {
+      "weight": 1,
+      "probability": "1/4",
+      "policy": {
+        "echo/0//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 1,
+        "iris/000/00/_": 0,
+        "iris/011/00/_": 0
+      },
+      "pay": [
+        9,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "weight": 1,
+      "probability": "1/4",
+      "policy": {
+        "echo/0//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/01/0/_": 0,
+        "iris/00/0/_": 0,
+        "iris/01/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/011/00/_": 1,
+        "iris/000/00/_": 1,
+        "iris/011/00/_": 0
+      },
+      "pay": [
+        3,
+        9,
+        9,
+        9
+      ]
+    }
+  ],
+  "q": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "qTickets": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "expectations": [
+    "15/2",
+    "15/2",
+    "15/2",
+    "15/2"
+  ],
+  "tight": [
+    {
+      "world": "A",
+      "link": "clear"
+    },
+    {
+      "world": "B",
+      "link": "clear"
+    },
+    {
+      "world": "C",
+      "link": "clear"
+    },
+    {
+      "world": "D",
+      "link": "clear"
+    }
+  ],
+  "upperBound": {
+    "value": "15/2",
+    "statement": "Every safe policy averages at most this value against q, therefore so does every lottery, and a minimum never exceeds an average."
+  }
+}

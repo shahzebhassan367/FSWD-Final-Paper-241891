@@ -176,7 +176,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\"key\": \"{{$guid}}\", \"version\": 1, \"action\": \"choose\", \"seat\": \"iris\", \"bit\": 0}"
+          "raw": "{\"key\": \"{{$guid}}\", \"beat\": 1, \"action\": \"choose\", \"seat\": \"iris\", \"bit\": 0}"
         }
       }
     },

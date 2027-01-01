@@ -1,0 +1,42 @@
+{
+  "operations": [
+    {
+      "tag": "n1",
+      "beat": 1,
+      "text": "door",
+      "op": "add",
+      "seen": [],
+      "author": "iris"
+    },
+    {
+      "tag": "n2",
+      "beat": 1,
+      "text": "door",
+      "op": "add",
+      "seen": [],
+      "author": "echo"
+    },
+    {
+      "tag": "r1",
+      "beat": 1,
+      "text": "door",
+      "op": "remove",
+      "seen": [
+        "n1"
+      ],
+      "author": "echo"
+    }
+  ],
+  "visible": [
+    {
+      "beat": 1,
+      "text": "door",
+      "tags": [
+        "n2"
+      ],
+      "authors": [
+        "echo"
+      ]
+    }
+  ]
+}

@@ -10,12 +10,19 @@
     "load": "node scripts/load.cjs",
     "field": "node scripts/field.cjs",
     "replay": "node scripts/replay.cjs",
-    "check": "prettier --check src web scripts tests && tsc --noEmit"
+    "check": "prettier --check src web scripts tests checker && tsc --noEmit",
+    "reconcile": "node dist/reconcile.js",
+    "checker": "node checker/verify.cjs",
+    "format": "prettier --write src web scripts tests checker"
   },
   "dependencies": {
     "@nestjs/common": "^11.2.16",
     "@nestjs/core": "^11.2.16",
     "@nestjs/platform-express": "^11.2.16",
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/context-async-hooks": "^2.2.0",
+    "@opentelemetry/core": "^2.2.0",
+    "@opentelemetry/sdk-trace-base": "^2.2.0",
     "@reduxjs/toolkit": "^2.17.0",
     "bcryptjs": "^3.0.3",
     "bootstrap": "^5.3.9",
@@ -39,6 +46,7 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^22.20.8",
+    "playwright-core": "^1.66.1",
     "prettier": "^3.10.3",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"
