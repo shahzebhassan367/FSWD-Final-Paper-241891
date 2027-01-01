@@ -1,0 +1,61 @@
+[
+ {
+  "panel": "Seconds at p95",
+  "series": 2,
+  "sample": "0.04999999999999996"
+ },
+ {
+  "panel": "HTTP responses per second",
+  "series": 2,
+  "sample": "1.0018164492753623"
+ },
+ {
+  "panel": "Read paths per second",
+  "series": 2,
+  "sample": "0.017851666666666665"
+ },
+ {
+  "panel": "Decisions per second",
+  "series": 3,
+  "sample": "0.1318321195652174"
+ },
+ {
+  "panel": "API reachability",
+  "series": 2,
+  "sample": "1"
+ },
+ {
+  "panel": "Resident memory in bytes",
+  "series": 2,
+  "sample": "109953024"
+ },
+ {
+  "panel": "Error share",
+  "series": 0
+ },
+ {
+  "panel": "Lock wait p95",
+  "series": 1,
+  "sample": "0.0009499999999999999"
+ },
+ {
+  "panel": "Stream backlog",
+  "series": 1,
+  "sample": "0"
+ },
+ {
+  "panel": "Oldest pending, seconds",
+  "series": 1,
+  "sample": "0"
+ },
+ {
+  "panel": "Stalled pairs",
+  "series": 1,
+  "sample": "8"
+ },
+ {
+  "panel": "Interpretation lag",
+  "series": 1,
+  "sample": "0"
+ }
+]

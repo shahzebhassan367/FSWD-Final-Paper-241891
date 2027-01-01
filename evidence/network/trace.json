@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "trace": "682a50892a71643973c140632554c8f9",
+   "span": "d309d90b58c8115d",
+   "parent": "726975af5ed435fd",
+   "name": "transaction",
+   "service": "api",
+   "ms": 13.573071,
+   "attributes": {
+    "dive.action": "open"
+   }
+  },
+  {
+   "trace": "682a50892a71643973c140632554c8f9",
+   "span": "726975af5ed435fd",
+   "name": "http",
+   "service": "api",
+   "ms": 16.641009,
+   "attributes": {
+    "http.method": "POST",
+    "http.status": 200
+   }
+  },
+  {
+   "trace": "682a50892a71643973c140632554c8f9",
+   "span": "9091f272fb8e858e",
+   "parent": "d309d90b58c8115d",
+   "name": "relay",
+   "service": "api",
+   "ms": 1.814323,
+   "attributes": {}
+  },
+  {
+   "trace": "682a50892a71643973c140632554c8f9",
+   "span": "06705733df42fe52",
+   "parent": "d309d90b58c8115d",
+   "name": "consume",
+   "service": "api",
+   "ms": 19.370843,
+   "attributes": {}
+  }
+ ]
+]

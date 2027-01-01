@@ -4,6 +4,7 @@ x-api: &api
   environment:
     DATABASE_URL: postgres://logic:${DB_PASSWORD:?}@db:5432/logic
     REDIS_URL: redis://cache:6379
+    TRACE_FILE: /tmp/trace.jsonl
     JWT_SECRET: ${JWT_SECRET:?}
     IRIS_PASSWORD: ${IRIS_PASSWORD:?}
     ECHO_PASSWORD: ${ECHO_PASSWORD:?}

@@ -1,0 +1,7 @@
+relay crash after send: exit 42, rows marked sent 0, stream length 915
+consumer crash after commit, before ack: exit 43, pending 30
+after recovery: 40 effects of 40, stream length 956, pending 0
+quarantine: nobody:1:0:score EntityNotFoundError: Could not find any entity of type "Disp
+stream deleted: 0 effects of 40
+reconcile: {"expected":1687,"rebuilt":40}, 40 effects of 40
+new dive after stream loss: 40 effects of 40

@@ -145,7 +145,7 @@
       },
       "targets": [
         {
-          "expr": "sum(rate(lucid_http_seconds_count{status=~\"5..\"}[2m])) / sum(rate(lucid_http_seconds_count[2m]))",
+          "expr": "(sum(rate(lucid_http_seconds_count{status=~\"5..\"}[2m])) or vector(0)) / sum(rate(lucid_http_seconds_count[2m]))",
           "refId": "A"
         }
       ]

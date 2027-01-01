@@ -13,5 +13,5 @@ Done means: behaviour implemented, a repeatable check passes, and evidence is st
 | Concurrent history checker | Accepts a real race, rejects an altered copy | - | Done |
 | PostgreSQL and Redis integration | Runs against real services | Migration | Done |
 | Docker release and rollback | Image promoted and rolled back | Integration | Done locally |
-| GitHub Actions release | Workflow passes | Integration | Not run |
+| GitHub Actions release | Workflow passes | Integration | Passed |
 | Reader test of a lost message | A person explains the screen twice | Client | To do by the student |
