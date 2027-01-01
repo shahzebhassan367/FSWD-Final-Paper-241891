@@ -1,0 +1,14 @@
+good localhost:5000/lucid@sha256:6b95b22da4f42e9e989994585760b7f40ea6390acd3468a83df5619e5052bca0
+candidate localhost:5000/lucid@sha256:bf7787c869518738502057c962b6cb4d4e6afd7cc61f60e83552e40cd1aeca49
+decisions before 1042, migration Theatre1767225600000
+good release exit 0, active localhost:5000/lucid@sha256:6b95b22da4f42e9e989994585760b7f40ea6390acd3468a83df5619e5052bca0
+candidate release exit 1, active localhost:5000/lucid@sha256:6b95b22da4f42e9e989994585760b7f40ea6390acd3468a83df5619e5052bca0
+--- candidate log
+{"ok":true,"node":"48459b3e3394"}C:\Users\CBT.ZETA31\Desktop\Final FSWD\Lucid\scripts\rehearsal.cjs:13
+  if (!r.ok) throw Error(JSON.stringify(v));
+Error: {"message":"Unavailable decision","error":"Conflict","statusCode":409}
+    at request (C:\Users\CBT.ZETA31\Desktop\Final FSWD\Lucid\scripts\rehearsal.cjs:13:20)
+    at async field (C:\Users\CBT.ZETA31\Desktop\Final FSWD\Lucid\scripts\rehearsal.cjs:44:15)
+{"ok":true,"node":"6a6b6591b3a3"}dive-1798800567061 Published 8 score 7
+running image localhost:5000/lucid@sha256:6b95b22da4f42e9e989994585760b7f40ea6390acd3468a83df5619e5052bca0
+decisions after 1065, migration Theatre1767225600000

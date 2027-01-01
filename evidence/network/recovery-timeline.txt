@@ -1,0 +1,8 @@
+15:46:56.699 replica east killed
+15:46:57.248 workers paused
+15:48:15.122 workload finished, exit 0
+15:48:15.630 backlog 257
+15:48:20.092 alerts: "alertname":"ServiceStalled" "alertname":"PublicationDelayed" 
+15:48:20.427 workers resumed
+15:48:26.798 east ready
+15:48:27.412 projections complete

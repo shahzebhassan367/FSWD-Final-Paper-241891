@@ -23,20 +23,27 @@ async function main() {
   const samples = [];
   const send = async (kind, url, token, body, expected = []) => {
     const start = performance.now();
-    let status = 200;
-    try {
-      await request(url, token, body);
-    } catch (e) {
+    let status = 0,
+      attempts = 0;
+    // A lost reply is retried with the same command key, as the client does.
+    while (status === 0 && attempts < 5) {
+      if (attempts++) await new Promise((r) => setTimeout(r, 150 * attempts));
       try {
-        status = JSON.parse(e.message).statusCode;
-      } catch {
-        status = 0;
+        await request(url, token, body);
+        status = 200;
+      } catch (e) {
+        try {
+          status = JSON.parse(e.message).statusCode ?? 0;
+        } catch {
+          status = 0;
+        }
       }
     }
     const ok = status === 200;
     samples.push({
       kind,
       status,
+      attempts,
       ms: performance.now() - start,
       outcome: ok
         ? "ok"
@@ -119,6 +126,7 @@ async function main() {
       p95ms: +(ok[Math.ceil(0.95 * ok.length) - 1] ?? 0).toFixed(1),
       deliberate: tally("deliberate"),
       timeouts: tally("timeout"),
+      retried: all.filter((s) => s.attempts > 1).length,
       unexpected: tally("unexpected"),
     };
   }

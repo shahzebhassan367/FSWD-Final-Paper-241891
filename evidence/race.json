@@ -8,8 +8,8 @@
     "verdict": "LINEARIZABLE",
     "order": [
       "op1",
-      "op3",
       "op2",
+      "op3",
       "op4",
       "op5",
       "op6",
@@ -17,7 +17,7 @@
       "op8"
     ],
     "omitted": [],
-    "explored": 11
+    "explored": 9
   },
   "journal": [
     {
@@ -26,7 +26,7 @@
       "beat": null,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "open",
         "action": "open",
         "version": 1,
@@ -39,7 +39,7 @@
       "beat": 1,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r1",
         "action": "choose",
         "seat": "iris",
@@ -54,7 +54,7 @@
       "beat": 1,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r2",
         "action": "choose",
         "seat": "echo",
@@ -69,7 +69,7 @@
       "beat": 2,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r3",
         "action": "choose",
         "seat": "iris",
@@ -84,7 +84,7 @@
       "beat": 2,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r4",
         "action": "choose",
         "seat": "echo",
@@ -99,7 +99,7 @@
       "beat": 3,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r5",
         "action": "choose",
         "seat": "iris",
@@ -114,7 +114,7 @@
       "beat": 3,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r6",
         "action": "choose",
         "seat": "echo",
@@ -129,8 +129,8 @@
       "beat": null,
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
-        "key": "r10",
+        "dive": "race-1798800273769",
+        "key": "r7",
         "action": "publish",
         "version": 8,
         "phase": "Published"
@@ -142,8 +142,8 @@
       "verdict": "LINEARIZABLE",
       "order": [
         "op1",
-        "op3",
         "op2",
+        "op3",
         "op4",
         "op5",
         "op6",
@@ -151,13 +151,13 @@
         "op8"
       ],
       "omitted": [],
-      "explored": 11
+      "explored": 9
     },
     "durableReceipt": {
       "state": "received",
       "receipt": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r5",
         "action": "choose",
         "seat": "iris",
@@ -182,99 +182,69 @@
           "order": [
             "op1",
             "op2",
+            "op3",
+            "op4"
+          ],
+          "state": {
+            "phase": "Published",
+            "version": 8,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op1",
+            "op2",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op1",
             "op3"
-          ],
-          "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
-            "trace": [
-              "00",
-              "00",
-              "01"
-            ]
-          },
-          "expected": {
-            "status": 200,
-            "body": {
-              "phase": "Published",
-              "version": 8
-            }
-          },
-          "recorded": {
-            "status": 409,
-            "body": null
-          }
-        },
-        {
-          "order": [
-            "op1",
-            "op2",
-            "op4"
-          ],
-          "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
-            "trace": [
-              "00",
-              "00",
-              "01"
-            ]
-          },
-          "expected": {
-            "status": 409,
-            "body": null
-          },
-          "recorded": {
-            "status": 200,
-            "body": {
-              "seat": "iris",
-              "beat": 3,
-              "bit": 1,
-              "state": "sealed"
-            }
-          }
-        },
-        {
-          "order": [
-            "op1",
-            "op3",
-            "op2",
-            "op4"
-          ],
-          "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
-            "trace": [
-              "00",
-              "00",
-              "01"
-            ]
-          },
-          "expected": {
-            "status": 409,
-            "body": null
-          },
-          "recorded": {
-            "status": 200,
-            "body": {
-              "seat": "iris",
-              "beat": 3,
-              "bit": 1,
-              "state": "sealed"
-            }
-          }
-        },
-        {
-          "order": [
-            "op1",
-            "op3",
-            "op4"
           ],
           "state": {
             "phase": "Dreaming",
@@ -295,10 +265,12 @@
           "recorded": {
             "status": 200,
             "body": {
-              "seat": "iris",
-              "beat": 3,
-              "bit": 1,
-              "state": "sealed"
+              "accepted": true,
+              "dive": "race-1798800273769",
+              "key": "r7",
+              "action": "publish",
+              "version": 8,
+              "phase": "Published"
             }
           }
         },
@@ -337,46 +309,80 @@
           "order": [
             "op2",
             "op1",
+            "op3",
+            "op4"
+          ],
+          "state": {
+            "phase": "Published",
+            "version": 8,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
+            "op1",
+            "op4"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "01"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "seat": "iris",
+              "beat": 3,
+              "bit": 1,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op2",
             "op3"
           ],
           "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
+            "phase": "Dreaming",
+            "version": 6,
+            "beat": 3,
+            "sealed": [
+              "echo"
+            ],
             "trace": [
               "00",
-              "00",
-              "01"
-            ]
-          },
-          "expected": {
-            "status": 200,
-            "body": {
-              "phase": "Published",
-              "version": 8
-            }
-          },
-          "recorded": {
-            "status": 409,
-            "body": null
-          }
-        },
-        {
-          "order": [
-            "op2",
-            "op1",
-            "op4"
-          ],
-          "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
-            "trace": [
-              "00",
-              "00",
-              "01"
+              "00"
             ]
           },
           "expected": {
@@ -386,49 +392,18 @@
           "recorded": {
             "status": 200,
             "body": {
-              "seat": "iris",
-              "beat": 3,
-              "bit": 1,
-              "state": "sealed"
+              "accepted": true,
+              "dive": "race-1798800273769",
+              "key": "r7",
+              "action": "publish",
+              "version": 8,
+              "phase": "Published"
             }
           }
         },
         {
           "order": [
             "op2",
-            "op3",
-            "op1",
-            "op4"
-          ],
-          "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
-            "sealed": [],
-            "trace": [
-              "00",
-              "00",
-              "01"
-            ]
-          },
-          "expected": {
-            "status": 409,
-            "body": null
-          },
-          "recorded": {
-            "status": 200,
-            "body": {
-              "seat": "iris",
-              "beat": 3,
-              "bit": 1,
-              "state": "sealed"
-            }
-          }
-        },
-        {
-          "order": [
-            "op2",
-            "op3",
             "op4",
             "op1"
           ],
@@ -451,7 +426,7 @@
             "status": 200,
             "body": {
               "accepted": true,
-              "dive": "race-1798798964946",
+              "dive": "race-1798800273769",
               "key": "r5",
               "action": "choose",
               "seat": "iris",
@@ -465,11 +440,12 @@
           "order": [
             "op2",
             "op4",
+            "op3",
             "op1"
           ],
           "state": {
-            "phase": "Awake",
-            "version": 7,
+            "phase": "Published",
+            "version": 8,
             "beat": 4,
             "sealed": [],
             "trace": [
@@ -486,7 +462,7 @@
             "status": 200,
             "body": {
               "accepted": true,
-              "dive": "race-1798798964946",
+              "dive": "race-1798800273769",
               "key": "r5",
               "action": "choose",
               "seat": "iris",
@@ -498,36 +474,36 @@
         },
         {
           "order": [
-            "op2",
-            "op4",
             "op3"
           ],
           "state": {
-            "phase": "Awake",
-            "version": 7,
-            "beat": 4,
+            "phase": "Dreaming",
+            "version": 5,
+            "beat": 3,
             "sealed": [],
             "trace": [
               "00",
-              "00",
-              "11"
+              "00"
             ]
           },
           "expected": {
-            "status": 200,
-            "body": {
-              "phase": "Published",
-              "version": 8
-            }
-          },
-          "recorded": {
             "status": 409,
             "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "accepted": true,
+              "dive": "race-1798800273769",
+              "key": "r7",
+              "action": "publish",
+              "version": 8,
+              "phase": "Published"
+            }
           }
         },
         {
           "order": [
-            "op3",
             "op4",
             "op1"
           ],
@@ -551,7 +527,42 @@
             "status": 200,
             "body": {
               "accepted": true,
-              "dive": "race-1798798964946",
+              "dive": "race-1798800273769",
+              "key": "r5",
+              "action": "choose",
+              "seat": "iris",
+              "beat": 3,
+              "bit": 0,
+              "state": "sealed"
+            }
+          }
+        },
+        {
+          "order": [
+            "op4",
+            "op2",
+            "op1"
+          ],
+          "state": {
+            "phase": "Awake",
+            "version": 7,
+            "beat": 4,
+            "sealed": [],
+            "trace": [
+              "00",
+              "00",
+              "11"
+            ]
+          },
+          "expected": {
+            "status": 409,
+            "body": null
+          },
+          "recorded": {
+            "status": 200,
+            "body": {
+              "accepted": true,
+              "dive": "race-1798800273769",
               "key": "r5",
               "action": "choose",
               "seat": "iris",

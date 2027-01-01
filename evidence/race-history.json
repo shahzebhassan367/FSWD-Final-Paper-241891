@@ -26,10 +26,10 @@
         "beat": 3,
         "bit": 0
       },
-      "invoke": 346.6901,
+      "invoke": 367.7977,
       "body": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r5",
         "action": "choose",
         "seat": "iris",
@@ -38,7 +38,7 @@
         "state": "sealed"
       },
       "status": 200,
-      "complete": 359.5659
+      "complete": 385.4615
     },
     {
       "id": "op2",
@@ -54,10 +54,10 @@
         "beat": 3,
         "bit": 1
       },
-      "invoke": 347.2216,
+      "invoke": 368.2222,
       "body": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r6",
         "action": "choose",
         "seat": "echo",
@@ -66,7 +66,7 @@
         "state": "sealed"
       },
       "status": 200,
-      "complete": 366.1062
+      "complete": 396.9722
     },
     {
       "id": "op3",
@@ -80,10 +80,17 @@
         "action": "publish",
         "version": 7
       },
-      "invoke": 347.7397,
-      "status": 409,
-      "body": null,
-      "complete": 362.8471
+      "invoke": 368.659,
+      "body": {
+        "accepted": true,
+        "dive": "race-1798800273769",
+        "key": "r7",
+        "action": "publish",
+        "version": 8,
+        "phase": "Published"
+      },
+      "status": 200,
+      "complete": 411.7548
     },
     {
       "id": "op4",
@@ -99,10 +106,10 @@
         "beat": 3,
         "bit": 1
       },
-      "invoke": 347.9856,
+      "invoke": 368.9069,
       "status": 409,
       "body": null,
-      "complete": 368.074
+      "complete": 388.3184
     },
     {
       "id": "op5",
@@ -118,10 +125,10 @@
         "beat": 3,
         "bit": 0
       },
-      "invoke": 368.0853,
+      "invoke": 411.7685,
       "body": {
         "accepted": true,
-        "dive": "race-1798798964946",
+        "dive": "race-1798800273769",
         "key": "r5",
         "action": "choose",
         "seat": "iris",
@@ -130,7 +137,7 @@
         "state": "sealed"
       },
       "status": 200,
-      "complete": 371.4648
+      "complete": 419.4162
     },
     {
       "id": "op6",
@@ -146,10 +153,10 @@
         "beat": 2,
         "bit": 0
       },
-      "invoke": 371.4772,
+      "invoke": 419.4305,
       "status": 409,
       "body": null,
-      "complete": 374.875
+      "complete": 426.4779
     },
     {
       "id": "op7",
@@ -163,17 +170,10 @@
         "action": "publish",
         "version": 7
       },
-      "invoke": 374.8855,
-      "body": {
-        "accepted": true,
-        "dive": "race-1798798964946",
-        "key": "r10",
-        "action": "publish",
-        "version": 8,
-        "phase": "Published"
-      },
-      "status": 200,
-      "complete": 380.2099
+      "invoke": 426.4901,
+      "status": 409,
+      "body": null,
+      "complete": 434.28
     },
     {
       "id": "op8",
@@ -185,7 +185,7 @@
       "args": {
         "action": "read"
       },
-      "invoke": 380.2228,
+      "invoke": 434.2944,
       "body": {
         "phase": "Published",
         "version": 8,
@@ -276,7 +276,7 @@
         }
       },
       "status": 200,
-      "complete": 384.0165
+      "complete": 441.9196
     }
   ],
   "final": {

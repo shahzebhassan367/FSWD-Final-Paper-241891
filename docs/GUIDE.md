@@ -8,6 +8,7 @@ Start with the commands in README.md. Further clients, with a server running:
 | Official dive, appeal and notes evidence | `node scripts/evidence.cjs` |
 | Disputed last pair | `node scripts/race.cjs`, then `node checker/history.cjs evidence/race-history.json` |
 | Workload | `npm run load` |
+| Replica, session, job and correction checks (Compose) | `node --env-file=.env scripts/network.cjs` |
 | Offline exhibits | `node scripts/exhibits.cjs` |
 | Generated atlas | `node scripts/generate.cjs 8 impossible` |
 | Tests | `npm test` and `npm run test:browser` (needs Google Chrome) |

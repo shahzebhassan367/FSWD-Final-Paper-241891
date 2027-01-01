@@ -1,0 +1,64 @@
+{
+  "concurrentOpen": [
+    200,
+    200,
+    409,
+    409
+  ],
+  "replicasWithSameView": 2,
+  "appeal": {
+    "second": {
+      "score": 2,
+      "fractured": false,
+      "source": {
+        "sequence": 4,
+        "interval": [
+          2,
+          4
+        ]
+      }
+    },
+    "original": {
+      "score": 9,
+      "fractured": false,
+      "source": {
+        "sequence": 0,
+        "interval": [
+          3,
+          4
+        ]
+      }
+    },
+    "first": {
+      "score": 6,
+      "fractured": true,
+      "source": {
+        "sequence": 0,
+        "interval": [
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "job": {
+    "pausedAt": [
+      "paused",
+      "1",
+      "0"
+    ],
+    "tokenA": "2",
+    "tokenB": "3",
+    "rowsWrittenByStaleToken": 0,
+    "final": [
+      "complete",
+      "5",
+      "16"
+    ],
+    "value": "17/2"
+  },
+  "signOut": {
+    "replicas": 2,
+    "status": 401
+  }
+}

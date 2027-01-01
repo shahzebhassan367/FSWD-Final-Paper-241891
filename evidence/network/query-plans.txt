@@ -1,0 +1,44 @@
+Timing is on.
+SELECT 20000
+Time: 165.404 ms
+ANALYZE
+Time: 50.973 ms
+                                            QUERY PLAN                                            
+--------------------------------------------------------------------------------------------------
+ Seq Scan on lab  (cost=0.00..2860.00 rows=1 width=904) (actual time=2.336..3.776 rows=1 loops=1)
+   Filter: ((dive = 'dive-1234'::text) AND (version = 5))
+   Rows Removed by Filter: 19999
+   Buffers: shared hit=2304 read=256
+ Planning:
+   Buffers: shared hit=24
+ Planning Time: 0.222 ms
+ Execution Time: 3.792 ms
+(8 rows)
+
+Time: 4.585 ms
+INSERT 0 10000
+Time: 59.305 ms
+CREATE INDEX
+Time: 87.157 ms
+ANALYZE
+Time: 69.153 ms
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Index Scan using lab_version on lab  (cost=0.29..8.31 rows=1 width=904) (actual time=0.122..0.124 rows=1 loops=1)
+   Index Cond: ((dive = 'dive-1234'::text) AND (version = 5))
+   Buffers: shared hit=1 read=2
+ Planning:
+   Buffers: shared hit=13 read=1
+ Planning Time: 0.801 ms
+ Execution Time: 0.189 ms
+(7 rows)
+
+Time: 1.872 ms
+INSERT 0 10000
+Time: 141.056 ms
+ index_size 
+------------
+ 1456 kB
+(1 row)
+
+Time: 0.580 ms
